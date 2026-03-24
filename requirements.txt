@@ -1,0 +1,8 @@
+ultralytics
+supervision
+streamlit==1.29.0
+streamlit-drawable-canvas
+opencv-python==4.10.0.84
+pandas
+numpy==1.26.4
+xlsxwriter
